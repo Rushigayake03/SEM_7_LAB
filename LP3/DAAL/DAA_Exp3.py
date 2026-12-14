@@ -10,17 +10,17 @@ def fractional_knapsack(weights, values, capacity):
     items.sort(reverse=True)
 
 
-    total = 0
+    totalvalue = 0
 
     for ratio, weight, value in items:
         if capacity >= weight:
             capacity -= weight
-            total += value
+            totalvalue += value
         else:
-            total += ratio * capacity
+            totalvalue += ratio * capacity # Take Fractional
             break
 
-    return total
+    return totalvalue
 
 
 # Take input from user

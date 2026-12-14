@@ -50,5 +50,5 @@ def printSolutions(boards):
 # main
 
 if __name__ == "__main__":
-    boards = solveNQueens(4)
+    boards = solveNQueens(8)
     printSolutions(boards)

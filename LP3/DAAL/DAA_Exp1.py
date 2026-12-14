@@ -30,8 +30,6 @@ print("Fibonacci number:", result1)
 print("Time Complexity: O(n)")
 print("Space Complexity: O(1)")
 
-
-
 result2 = fibonacci_recursive(n)
 print("\nRecursive Method")
 print("Fibonacci number:", result2)
